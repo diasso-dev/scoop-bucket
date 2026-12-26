@@ -1,16 +1,16 @@
 {
-  "version": "0.5.14",
+  "version": "0.5.15",
   "description": "AI vendors and models a codebase calls, with the file and line for each",
   "homepage": "https://diasso.dev",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/diasso-dev/diasso-scan/releases/download/v0.5.14/diasso-scan_0.5.14_windows_amd64.zip",
-      "hash": "cade59c072dd9e7739af1dd5cedd483019193de158cf1e5018af31ac00b9882e"
+      "url": "https://github.com/diasso-dev/diasso-scan/releases/download/v0.5.15/diasso-scan_0.5.15_windows_amd64.zip",
+      "hash": "5a401cdac4bfa79400e3574918600294278810e85b405946d4e71f2a1d9dbb29"
     },
     "arm64": {
-      "url": "https://github.com/diasso-dev/diasso-scan/releases/download/v0.5.14/diasso-scan_0.5.14_windows_arm64.zip",
-      "hash": "22e83a053324dc9b2eea2390657b779a9f805f123ef54b8bfa944408531fe3a2"
+      "url": "https://github.com/diasso-dev/diasso-scan/releases/download/v0.5.15/diasso-scan_0.5.15_windows_arm64.zip",
+      "hash": "be9c41028ed7c6d59d32da371319b7577c388d3fcd019d86e4b87ff0e507de8b"
     }
   },
   "bin": "diasso-scan.exe"
