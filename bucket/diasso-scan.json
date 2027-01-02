@@ -1,16 +1,16 @@
 {
-  "version": "0.5.47",
+  "version": "0.5.48",
   "description": "Finds AI models in your code that get shut off, and the AI vendors it calls",
   "homepage": "https://diasso.dev",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/diasso-dev/diasso-scan/releases/download/v0.5.47/diasso-scan_0.5.47_windows_amd64.zip",
-      "hash": "5d18377dbde57eedefb74f41407f78665dba92a9d3372943c5cce24ec9048c7a"
+      "url": "https://github.com/diasso-dev/diasso-scan/releases/download/v0.5.48/diasso-scan_0.5.48_windows_amd64.zip",
+      "hash": "21cdce3bf7860e2b7fb6904a90856a09db8d7a567f15349a1495061152399c91"
     },
     "arm64": {
-      "url": "https://github.com/diasso-dev/diasso-scan/releases/download/v0.5.47/diasso-scan_0.5.47_windows_arm64.zip",
-      "hash": "3b9c15b9511c05a95260f10a3d0af53596d67fa0d8a6a008d8dab27f3d9b8fbd"
+      "url": "https://github.com/diasso-dev/diasso-scan/releases/download/v0.5.48/diasso-scan_0.5.48_windows_arm64.zip",
+      "hash": "b157b3ffdf1144994c2723cfa281744f9777dc261797a8c2523a0c417a40a9b6"
     }
   },
   "bin": "diasso-scan.exe"
